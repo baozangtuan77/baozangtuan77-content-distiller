@@ -345,3 +345,7 @@ P0-P3 清单。每条**必须可执行**，具体到改哪个文件 / 做哪个�
 蒸馏引擎的"提取不诠释 / 置信度标注 / 可蒸馏度评分"思路，参考了开源社区的 distiller 类项目。本工具的差异化在 config 驱动的**交叉对比 + 业务映射**两层。
 
 作者：宝藏团七七（[baozangtuan77](https://github.com/baozangtuan77)）· MIT License
+
+---
+
+想把课程笔记变成下一条小红书选题？可以到[宝藏团官网](https://baozangtuan.cn/?utm_source=github&utm_medium=opensource&utm_campaign=content-distiller&utm_content=skill)试用柒灵 AI，或了解母婴、家居博主的线下实战课。

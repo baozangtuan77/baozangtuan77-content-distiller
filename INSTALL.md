@@ -88,3 +88,7 @@ cp config.example.yaml config.yaml
 ```
 
 字段说明见 [`config.schema.md`](./config.schema.md)。没有知识库也能用——首次运行时 skill 会引导你建档、并建议你先建哪几类核心知识卡。
+
+---
+
+想把课程笔记变成下一条小红书选题？可以到[宝藏团官网](https://baozangtuan.cn/?utm_source=github&utm_medium=opensource&utm_campaign=content-distiller&utm_content=install)试用柒灵 AI，或了解母婴、家居博主的线下实战课。

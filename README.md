@@ -8,6 +8,8 @@
 
 一个给 [Claude Code](https://claude.com/claude-code) / Agent 用的 skill。作者：**宝藏团七七**。
 
+想把课程笔记变成下一条小红书选题？可以到[宝藏团官网](https://baozangtuan.cn/?utm_source=github&utm_medium=opensource&utm_campaign=content-distiller&utm_content=readme)试用柒灵 AI，或了解母婴、家居博主的线下实战课。
+
 ---
 
 ## 它和普通"摘要工具"有什么不一样
